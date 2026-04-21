@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UberX × SpaceX — Space Rides</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="app-shell">
+  <main class="launch" aria-label="Pantalla de carga">
+    <h1 class="visually-hidden">UberX × SpaceX — Space Rides. Cargando tu viaje espacial.</h1>
+
+  <!-- SVG: trazo orbital -->
+    <svg class="launch__orbit" viewBox="0 0 430 820" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <!-- Trazo principal -->
+    <path d="M -50 870 Q 190 430 480 -50"
+      class="launch__path"
+      stroke="url(#og1)" stroke-width="1.5" stroke-linecap="round"
+      />
+    <!-- Brillo secundario -->
+    <path d="M -50 870 Q 190 430 480 -50"
+      class="launch__path launch__path--glow"
+      stroke="white" stroke-width=".5" stroke-linecap="round" opacity=".5"
+      />
+    <!-- Punto nave -->
+    <circle class="launch__beacon" cx="210" cy="415" r="3" fill="white" opacity=".7"/>
+    <circle class="launch__beacon" cx="210" cy="415" r="9" fill="white" opacity=".12"/>
+    <defs>
+      <linearGradient id="og1" x1="-50" y1="870" x2="480" y2="-50" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="transparent"/>
+        <stop offset="25%" stop-color="rgba(100,179,255,.2)"/>
+        <stop offset="55%" stop-color="rgba(32,227,178,.6)"/>
+        <stop offset="80%" stop-color="rgba(255,255,255,.95)"/>
+        <stop offset="100%" stop-color="transparent"/>
+      </linearGradient>
+    </defs>
+    </svg>
+
+    <div class="launch__stack">
+      <p class="launch__tag">× S P A C E X</p>
+      <p class="launch__logo">UBERX</p>
+      <div class="launch__divider" aria-hidden="true">
+        <div class="launch__line"></div>
+        <span class="launch__meta">SPACE RIDES</span>
+        <div class="launch__line"></div>
+      </div>
+      <div class="launch__chip">
+        <span class="launch__dot" aria-hidden="true"></span>
+        Intergalactic Travel — Est. 2053
+      </div>
+      <div>
+        <div class="launch__loader" aria-hidden="true"><div class="launch__bar"></div></div>
+        <p class="launch__hint">Preparing your space ride...</p>
+      </div>
+    </div>
+
+    <a href="screens/home.html" class="launch__enter">
+      Board Now <span aria-hidden="true">▶</span>
+    </a>
+  </main>
+</div>
+</body>
+</html>
