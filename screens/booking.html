@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Space Rides — Confirmar reserva</title>
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body>
+  <div class="app-shell">
+    <main class="booking">
+
+      <!-- Cabecera -->
+      <header class="ui-header">
+        <a href="home.html" class="ui-iconBtn" aria-label="Volver">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+        </a>
+        <h1 class="ui-header__title">Confirmar reserva</h1>
+        <div class="ui-header__slot" aria-hidden="true"></div>
+      </header>
+
+      <div class="booking__scroll">
+
+        <!-- Itinerario del viaje -->
+        <section class="itinerary" aria-label="Resumen del viaje">
+          <div class="itinerary__route" aria-label="Ruta del trayecto">
+            <div class="planetPill">
+              <div class="planetPill__ico" aria-hidden="true">🌍</div>
+              <div class="planetPill__name">Tierra</div>
+            </div>
+            <div class="itinerary__arrow" aria-hidden="true">→</div>
+            <div class="planetPill">
+              <div class="planetPill__ico" aria-hidden="true">🔴</div>
+              <div class="planetPill__name">Marte</div>
+            </div>
+          </div>
+
+          <div class="facts" role="list">
+            <div class="fact" role="listitem">
+              <div class="fact__k">Nave</div>
+              <div class="fact__v">Crew Dragon</div>
+            </div>
+            <div class="fact" role="listitem">
+              <div class="fact__k">Duración</div>
+              <div class="fact__v">18d 13h</div>
+            </div>
+            <div class="fact" role="listitem">
+              <div class="fact__k">Lanzamiento</div>
+              <div class="fact__v">12/03/53 · 19:30</div>
+            </div>
+            <div class="fact" role="listitem">
+              <div class="fact__k">Precio</div>
+              <div class="fact__v fact__v--accent">48.5 ◈</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Pasajero -->
+        <h2 class="sectionTitle">Pasajero</h2>
+        <section class="passCard" aria-label="Datos del pasajero">
+          <div class="passCard__avatar" aria-hidden="true">WT</div>
+          <div class="passCard__text">
+            <div class="passCard__name">William Teig</div>
+            <div class="passCard__seat">Asiento 24A · Clase Económica</div>
+          </div>
+        </section>
+
+        <!-- Complementos -->
+        <h2 class="sectionTitle">Complementos</h2>
+        <section aria-label="Servicios adicionales">
+          <div class="addon">
+            <div class="addon__left">
+              <span class="addon__ico" aria-hidden="true">🧳</span>
+              <span class="addon__name">Equipaje espacial (50 kg)</span>
+            </div>
+            <span class="addon__price">+2.5 ◈</span>
+          </div>
+          <div class="addon">
+            <div class="addon__left">
+              <span class="addon__ico" aria-hidden="true">🍽️</span>
+              <span class="addon__name">Paquete de alimentación espacial</span>
+            </div>
+            <span class="addon__price">+1.0 ◈</span>
+          </div>
+          <div class="addon">
+            <div class="addon__left">
+              <span class="addon__ico" aria-hidden="true">🛡️</span>
+              <span class="addon__name">Seguro de viaje espacial</span>
+            </div>
+            <span class="addon__price">+3.0 ◈</span>
+          </div>
+        </section>
+
+      </div><!-- /.booking__scroll -->
+
+      <!-- CTA de pago -->
+      <div class="booking__cta">
+        <a href="payment-methods.html" class="ui-btn ui-btn--primary ui-btn--block" aria-label="Continuar al pago">
+          Continuar al pago →
+        </a>
+      </div>
+
+    </main>
+  </div>
+</body>
+</html>
