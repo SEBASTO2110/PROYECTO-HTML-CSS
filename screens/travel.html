@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Space Rides — Vuelos disponibles</title>
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body>
+  <div class="app-shell">
+    <input type="checkbox" id="sheet-toggle" aria-label="Expandir panel de naves">
+    <div class="trip">
+
+      <!-- Mapa espacial -->
+      <div class="trip__map" aria-label="Mapa de ruta espacial">
+        <div class="trip__back">
+          <a href="home.html" class="ui-iconBtn" aria-label="Volver al inicio">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6"/>
+            </svg>
+          </a>
+        </div>
+
+        <svg class="trip__svg" viewBox="0 0 430 320" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M 95 230 Q 215 70 345 80"
+            stroke="rgba(192,132,252,.38)"
+            stroke-width="1.5"
+            stroke-dasharray="6 5"
+            fill="none"
+            stroke-linecap="round"/>
+          <circle cx="95"  cy="230" r="30" fill="url(#earthG)" filter="url(#glow)"/>
+          <circle cx="345" cy="80"  r="24" fill="url(#marsG)"  filter="url(#glow)"/>
+          <text class="trip__ship" x="218" y="148" font-size="20" text-anchor="middle" dominant-baseline="middle">🚀</text>
+          <defs>
+            <radialGradient id="earthG" cx="38%" cy="32%">
+              <stop offset="0%"   stop-color="#7bd3ff"/>
+              <stop offset="50%"  stop-color="#2a76ff"/>
+              <stop offset="100%" stop-color="#12275a"/>
+            </radialGradient>
+            <radialGradient id="marsG" cx="38%" cy="32%">
+              <stop offset="0%"   stop-color="#ff9d6a"/>
+              <stop offset="55%"  stop-color="#ff5f6d"/>
+              <stop offset="100%" stop-color="#5a1734"/>
+            </radialGradient>
+            <filter id="glow">
+              <feGaussianBlur stdDeviation="5" result="b"/>
+              <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+        </svg>
+
+        <div class="routeChip routeChip--from">🌍 Tierra
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+        </div>
+        <div class="routeChip routeChip--to">Marte 🔴
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+        </div>
+      </div><!-- /.trip__map -->
+
+      <!-- Panel inferior de naves -->
+      <div class="sheet" aria-label="Selector de naves espaciales">
+        <label for="sheet-toggle" class="sheet__handleBtn" aria-label="Expandir o contraer panel">
+          <div class="sheet__handle" aria-hidden="true"></div>
+        </label>
+        <p class="sheet__note">⚠ Tarifas elevadas por actividad de escombros espaciales</p>
+
+        <!-- Lista de naves -->
+        <div class="sheet__list">
+          <label for="sheet-toggle" class="sheet__tap">
+            <div class="shipRow shipRow--active">
+              <div class="shipRow__ico" aria-hidden="true">🛸</div>
+              <div class="shipRow__body">
+                <p class="shipRow__name">Crew Dragon</p>
+                <p class="shipRow__meta">Próximo lanzamiento: 12/03/53 · 19:30</p>
+              </div>
+              <div class="shipRow__price">48.5 <div class="token" aria-hidden="true">◈</div></div>
+            </div>
+          </label>
+
+          <div class="shipRow">
+            <div class="shipRow__ico" aria-hidden="true">🚀</div>
+            <div class="shipRow__body">
+              <p class="shipRow__name">Starliner</p>
+              <p class="shipRow__meta">Próximo lanzamiento: 24/03/53 · 12:30</p>
+            </div>
+            <div class="shipRow__price">51.2 <div class="token" aria-hidden="true">◈</div></div>
+          </div>
+
+          <div class="shipRow">
+            <div class="shipRow__ico" aria-hidden="true">✈️</div>
+            <div class="shipRow__body">
+              <p class="shipRow__name">Dream Chaser</p>
+              <p class="shipRow__meta">Próximo lanzamiento: 24/03/53 · 12:30</p>
+            </div>
+            <div class="shipRow__price">102.5 <div class="token" aria-hidden="true">◈</div></div>
+          </div>
+
+          <div class="sheet__actions">
+            <a href="payment-methods.html" class="walletLink">
+              <div class="walletLink__left">
+                <span aria-hidden="true">◈</span> Métodos de pago
+              </div>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+            </a>
+
+            <div class="swipe">
+              <div class="swipe__track" aria-hidden="true"></div>
+              <div class="swipe__thumb" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d0b1e" stroke-width="2.5">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </div>
+              <input type="range" min="0" max="100" value="0" aria-label="Desliza para confirmar tu reserva">
+              <span class="swipe__label">Desliza para confirmar</span>
+            </div>
+          </div>
+        </div><!-- /.sheet__list -->
+
+        <!-- Vista de detalle de nave -->
+        <div class="sheet__detail">
+          <label for="sheet-toggle" class="sheet__tap">
+            <div class="shipFocus__art" aria-hidden="true">🛸</div>
+          </label>
+          <div class="shipFocus__pad">
+            <div class="shipFocus__top">
+              <span class="shipFocus__title">Crew Dragon</span>
+              <div class="shipFocus__cost">48.5 <div class="token" aria-hidden="true">◈</div></div>
+            </div>
+            <p class="shipFocus__line">Lanzamiento · 12/03/53 · 19:30</p>
+            <p class="shipFocus__line">Trayecto · 18 días, 13 horas</p>
+          </div>
+
+          <div class="sheet__actions">
+            <a href="payment-methods.html" class="walletLink">
+              <div class="walletLink__left">
+                <span aria-hidden="true">◈</span> Conectar billetera
+              </div>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+            </a>
+
+            <div class="swipe">
+              <div class="swipe__track" aria-hidden="true"></div>
+              <div class="swipe__thumb" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d0b1e" stroke-width="2.5">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </div>
+              <input type="range" min="0" max="100" value="0" aria-label="Desliza para confirmar tu reserva">
+              <span class="swipe__label">Desliza para confirmar</span>
+            </div>
+          </div>
+        </div><!-- /.sheet__detail -->
+
+      </div><!-- /.sheet -->
+    </div><!-- /.trip -->
+  </div>
+</body>
+</html>
