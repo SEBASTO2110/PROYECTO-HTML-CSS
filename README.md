@@ -62,4 +62,4 @@ Integración de JavaScript para funcionalidad dinámica
 Conexión con backend
 Animaciones avanzadas
 Adaptación completa a dispositivos móviles
-Implementación de modo claro/oscuro
+Implementación de modo claro/oscuro 
