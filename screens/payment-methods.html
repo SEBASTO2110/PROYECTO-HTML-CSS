@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Space Rides — Métodos de pago</title>
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body>
+  <div class="app-shell">
+    <main class="pay">
+
+      <!-- Cabecera -->
+      <header class="ui-header">
+        <a href="travel.html" class="ui-iconBtn" aria-label="Volver">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+        </a>
+        <h1 class="ui-header__title">Métodos de pago</h1>
+        <div class="ui-header__slot" aria-hidden="true"></div>
+      </header>
+
+      <div class="pay__scroll">
+
+        <!-- Búsqueda -->
+        <div class="pay__pad">
+          <div class="ui-field" role="search">
+            <svg class="ui-field__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+            </svg>
+            <input class="ui-input" type="search" placeholder="Buscar método de pago" aria-label="Buscar método de pago">
+          </div>
+        </div>
+
+        <!-- Lista de tarjetas -->
+        <div class="payList" role="list">
+
+          <!-- Tarjeta predeterminada -->
+          <div role="listitem">
+            <button class="payCard" aria-label="Tarjeta terminada en 1234, predeterminada">
+              <div class="payCard__logo" aria-hidden="true">💳</div>
+              <div class="payCard__info">
+                <div class="payCard__num">
+                  **** **** **** 1234
+                  <span class="ui-badge ui-badge--warn">Predeterminada</span>
+                </div>
+                <p class="payCard__exp">Vence 12/25</p>
+              </div>
+              <div class="payCard__actions">
+                <div class="kebab" aria-hidden="true"><span></span><span></span><span></span></div>
+              </div>
+            </button>
+          </div>
+
+          <!-- Visa -->
+          <div role="listitem">
+            <button class="payCard" aria-label="Tarjeta Visa terminada en 5678">
+              <div class="payCard__logo payCard__logo--visa" aria-hidden="true">VISA</div>
+              <div class="payCard__info">
+                <div class="payCard__num">**** **** **** 5678</div>
+                <p class="payCard__exp">Vence 01/26</p>
+              </div>
+              <div class="payCard__actions">
+                <span class="iconKey" aria-label="Editar tarjeta">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
+                    <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
+                  </svg>
+                </span>
+                <span class="iconKey iconKey--danger" aria-label="Eliminar tarjeta">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polyline points="3 6 5 6 21 6"/>
+                    <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/>
+                    <path d="M10 11v6M14 11v6"/>
+                  </svg>
+                </span>
+              </div>
+            </button>
+          </div>
+
+          <!-- PayPal -->
+          <div role="listitem">
+            <button class="payCard" aria-label="Cuenta PayPal">
+              <div class="payCard__logo payCard__logo--paypal" aria-hidden="true">Pay</div>
+              <div class="payCard__info">
+                <div class="payCard__num">PayPal</div>
+                <p class="payCard__exp">william@spacex-rides.com</p>
+              </div>
+              <div class="payCard__actions">
+                <span class="iconKey" aria-label="Editar cuenta PayPal">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
+                    <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
+                  </svg>
+                </span>
+                <span class="iconKey iconKey--danger" aria-label="Eliminar cuenta PayPal">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polyline points="3 6 5 6 21 6"/>
+                    <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/>
+                    <path d="M10 11v6M14 11v6"/>
+                  </svg>
+                </span>
+              </div>
+            </button>
+          </div>
+
+        </div><!-- /.payList -->
+      </div><!-- /.pay__scroll -->
+
+      <!-- Botón de confirmación -->
+      <div class="pay__cta">
+        <a href="receipt.html" class="ui-btn ui-btn--primary ui-btn--block" aria-label="Confirmar pago">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <line x1="12" y1="5" x2="12" y2="19"/>
+            <line x1="5" y1="12" x2="19" y2="12"/>
+          </svg>
+          Confirmar pago
+        </a>
+      </div>
+
+    </main>
+  </div>
+</body>
+</html>
