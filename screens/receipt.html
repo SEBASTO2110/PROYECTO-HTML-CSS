@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Space Rides — Comprobante de pago</title>
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body class="theme--light">
+  <div class="app-shell">
+    <main class="receipt">
+
+      <!-- Cabecera -->
+      <header class="ui-header">
+        <a href="payment-methods.html" class="ui-iconBtn" aria-label="Volver">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+        </a>
+        <h1 class="ui-header__title">Comprobante</h1>
+        <div class="ui-header__slot" aria-hidden="true"></div>
+      </header>
+
+      <div class="receipt__scroll">
+        <div class="receiptCard">
+
+          <!-- Monto principal -->
+          <div class="amount">
+            <div class="amount__value">$859.50</div>
+            <p class="amount__name">Viaje espacial — Crew Dragon</p>
+            <p class="amount__date">15 oct 2024 · 08:15 AM</p>
+          </div>
+
+          <hr class="sep">
+
+          <!-- Detalles del vuelo -->
+          <section aria-label="Detalles del vuelo">
+            <p class="rTitle">Detalles del vuelo</p>
+            <div class="flight" aria-label="Ruta de vuelo">
+
+              <!-- Origen -->
+              <div class="flight__end">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M17.8 19.2L16 11l3.5-3.5C21 6 21 4 19.5 2.5S18 2 16.5 3.5L13 7 4.8 5.2l-1.5 1.5 7.08 3.54-2.76 2.76-1.6-1.18L5 13.5l4.5 4.5 1.5-1.5-1.18-1.6 2.76-2.76 3.54 7.08z"/>
+                </svg>
+                <div class="flight__code">JFK</div>
+                <div class="flight__time">10:30 AM</div>
+              </div>
+
+              <!-- Conector central -->
+              <div class="flight__mid" aria-hidden="true">
+                <div class="flight__line"></div>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </div>
+
+              <!-- Destino -->
+              <div class="flight__end flight__end--r">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M2.5 19h19v2h-19zm19.57-9.36c-.21-.8-1.04-1.28-1.84-1.06L14.92 10l-6.9-6.43-1.93.51 4.14 7.17-4.97 1.33-1.97-1.54-1.45.39 2.59 4.49 16.7-4.47c.81-.22 1.28-1.05 1.07-1.81z"/>
+                </svg>
+                <div class="flight__code">LAX</div>
+                <div class="flight__time">01:45 PM</div>
+              </div>
+
+            </div>
+
+            <div class="row">
+              <span class="row__k">Número de vuelo</span>
+              <span class="row__v">AN123</span>
+            </div>
+            <div class="row">
+              <span class="row__k">Asiento</span>
+              <span class="row__v">24A</span>
+            </div>
+
+            <hr class="sep sep--tight">
+
+            <!-- Desglose de costos -->
+            <div class="row">
+              <span class="row__k">Tarifa base</span>
+              <span class="row__v">$780.00</span>
+            </div>
+            <div class="row">
+              <span class="row__k">Impuestos y tasas</span>
+              <span class="row__v">$79.50</span>
+            </div>
+            <div class="row row--total">
+              <span class="row__k">Total pagado</span>
+              <span class="row__v">$859.50</span>
+            </div>
+
+            <hr class="sep sep--tight">
+
+            <!-- Metadatos del pago -->
+            <div class="meta">
+              <div class="metaRow">
+                <span class="metaRow__k">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="1" y="4" width="22" height="16" rx="2"/>
+                    <line x1="1" y1="10" x2="23" y2="10"/>
+                  </svg>
+                  Método de pago
+                </span>
+                <span class="metaRow__v">Amex **** 5678</span>
+              </div>
+              <div class="metaRow">
+                <span class="metaRow__k">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+                    <line x1="7" y1="7" x2="7.01" y2="7"/>
+                  </svg>
+                  Categoría
+                </span>
+                <span class="pillTag">Viaje</span>
+              </div>
+            </div>
+
+          </section>
+        </div><!-- /.receiptCard -->
+      </div><!-- /.receipt__scroll -->
+
+      <!-- Herramientas del comprobante -->
+      <div class="receipt__tools" role="toolbar" aria-label="Acciones del comprobante">
+        <button class="toolBtn" aria-label="Compartir comprobante">
+          <div class="toolBtn__ico" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#6d28d9" stroke-width="2">
+              <circle cx="18" cy="5" r="3"/>
+              <circle cx="6" cy="12" r="3"/>
+              <circle cx="18" cy="19" r="3"/>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+            </svg>
+          </div>
+          Compartir
+        </button>
+        <button class="toolBtn" aria-label="Descargar comprobante">
+          <div class="toolBtn__ico" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#6d28d9" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+          </div>
+          Descargar
+        </button>
+        <button class="toolBtn" aria-label="Categorizar gasto">
+          <div class="toolBtn__ico" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#6d28d9" stroke-width="2">
+              <path d="M12 20h9"/>
+              <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+            </svg>
+          </div>
+          Categorizar
+        </button>
+      </div>
+
+    </main>
+  </div>
+</body>
+</html>
