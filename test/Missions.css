@@ -1,0 +1,200 @@
+/* =========================================================
+   SPACE RIDES — Design System
+   Paleta: Cosmos profundo + acento dorado/ámbar
+   ========================================================= */
+
+   :root {
+    /* ── Fondos ─────────────────────────────────────────── */
+    --c-void:    #06050f;        /* negro cosmos */
+    --c-ink:     #0d0b1e;        /* azul noche profundo */
+    --c-panel:   #13112a;        /* panel oscuro */
+    --c-panel-2: #181634;        /* panel secundario */
+    --c-sheet:   #100e26;        /* hoja/drawer */
+  
+    /* ── Cristal / blur ─────────────────────────────────── */
+    --glass:     rgba(255,255,255,.05);
+    --glass-2:   rgba(255,255,255,.09);
+    --glass-bd:  rgba(255,255,255,.09);
+    --glass-bd-2:rgba(255,255,255,.16);
+    --blur:      24px;
+    --blur-sm:   14px;
+  
+    /* ── Acento principal: violeta + dorado ─────────────── */
+    --a:         #c084fc;        /* violeta suave */
+    --a-2:       #f59e0b;        /* ámbar/dorado */
+    --a-dim:     rgba(192,132,252,.16);
+    --a-glow:    rgba(192,132,252,.32);
+    --a-2-dim:   rgba(245,158,11,.14);
+    --a-2-glow:  rgba(245,158,11,.30);
+  
+    /* ── Estados ────────────────────────────────────────── */
+    --warn:      #fbbf24;
+    --warn-dim:  rgba(251,191,36,.14);
+    --danger:    #f87171;
+    --success:   #34d399;
+  
+    /* ── Texto ───────────────────────────────────────────  */
+    --t-0: #f0ecff;              /* blanco violáceo */
+    --t-1: rgba(240,236,255,.75);
+    --t-2: rgba(240,236,255,.50);
+    --t-3: rgba(240,236,255,.30);
+  
+    /* ── Tipografía ──────────────────────────────────────  */
+    --ff-display: ui-rounded, "Hiragino Maru Gothic ProN", Nunito,
+                  "Apple SD Gothic Neo", system-ui, sans-serif;
+    --ff-body:    Seravek, "Gill Sans Nova", Ubuntu, Calibri,
+                  "DejaVu Sans", source-sans-pro, sans-serif;
+    --ff-mono:    "Courier Prime", "Lucida Console", "Courier New", monospace;
+  
+    /* ── Escala de tamaños ───────────────────────────────  */
+    --fz-2xs: .6875rem;
+    --fz-xs:  .8125rem;
+    --fz-sm:  .9375rem;
+    --fz-md:  1rem;
+    --fz-lg:  1.125rem;
+    --fz-xl:  1.375rem;
+    --fz-2xl: 1.75rem;
+    --fz-3xl: 2.4rem;
+    --fz-4xl: 3.25rem;
+  
+    /* ── Espaciado ───────────────────────────────────────  */
+    --sp-1: .25rem;   --sp-2: .5rem;   --sp-3: .75rem;
+    --sp-4: 1rem;     --sp-5: 1.25rem; --sp-6: 1.5rem;
+    --sp-7: 2rem;     --sp-8: 2.5rem;  --sp-9: 3rem;
+    --sp-10: 4rem;
+  
+    /* ── Radios ──────────────────────────────────────────  */
+    --r-sm:   10px;
+    --r-md:   16px;
+    --r-lg:   22px;
+    --r-xl:   28px;
+    --r-pill: 9999px;
+  
+    /* ── Movimiento ──────────────────────────────────────  */
+    --ease:        cubic-bezier(.16,1,.3,1);
+    --ease-spring: cubic-bezier(.2,1.4,.35,1);
+    --dur:         .26s;
+  
+    /* ── Color de ruta ───────────────────────────────────  */
+    --route-color: 192,132,252;
+  }
+  
+  /* ── Reset ─────────────────────────────────────────────── */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+  h1, h2, h3 { font-family: var(--ff-display); }
+  
+  body {
+    font-family: var(--ff-body);
+    background:
+      radial-gradient(1100px 800px at 30% 15%, rgba(192,132,252,.10) 0%, transparent 60%),
+      radial-gradient(800px 700px at 80% 80%, rgba(245,158,11,.08) 0%, transparent 55%),
+      var(--c-void);
+    color: var(--t-0);
+    line-height: 1.5;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  a    { color: inherit; text-decoration: none; }
+  button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+  ul, ol { list-style: none; }
+  input  { font-family: inherit; }
+  img, svg { display: block; max-width: 100%; }
+  
+  /* ── Marco de la app ───────────────────────────────────── */
+  .app-shell {
+    width: 100%;
+    max-width: 430px;
+    min-height: 100dvh;
+    background:
+      linear-gradient(180deg, rgba(192,132,252,.05), transparent 35%),
+      var(--c-ink);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* ── Vidrio ────────────────────────────────────────────── */
+  .u-glass {
+    background: var(--glass);
+    border: 1px solid var(--glass-bd);
+    border-radius: var(--r-xl);
+    -webkit-backdrop-filter: blur(var(--blur));
+    backdrop-filter: blur(var(--blur));
+  }
+  
+ 
+  
+  /* ========================================================
+     CABECERA DE PANTALLA
+     ======================================================== */
+  .ui-header {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-3);
+    padding: var(--sp-6) var(--sp-6) var(--sp-4);
+  }
+  .ui-header__title {
+    flex: 1;
+    text-align: center;
+    font-family: var(--ff-display);
+    font-size: var(--fz-lg);
+    font-weight: 900;
+    letter-spacing: .05em;
+    color: var(--t-0);
+  }
+  .ui-header__slot { width: 38px; flex-shrink: 0; }
+  
+  
+  /* ========================================================
+     ANIMACION PLANETAS FLOTANTES
+     ======================================================== */
+  @keyframes k-float    { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-6px); } }
+  
+  /* ========================================================
+     PANTALLA RESERVA (BOOKING)
+     ======================================================== */
+  .booking         { display: flex; flex-direction: column; min-height: 100dvh; }
+  .booking__scroll { flex: 1; overflow: auto; padding: 0 var(--sp-6) 110px; }
+  
+  .sectionTitle {
+    font-family: var(--ff-display);
+    font-size: var(--fz-md);
+    font-weight: 950;
+    letter-spacing: .05em;
+    color: var(--t-0);
+    margin: var(--sp-5) 0 var(--sp-4);
+  }
+  
+  /* Tarjeta de itinerario */
+  .itinerary {
+    margin-top: var(--sp-2);
+    padding: var(--sp-6);
+    border-radius: var(--r-xl);
+    background:
+      radial-gradient(240px 130px at 82% 16%, rgba(192,132,252,.18), transparent 65%),
+      radial-gradient(240px 130px at 20% 82%, rgba(0, 0, 0, 0.14), transparent 65%),
+      rgba(255,255,255,.03);
+    border: 1px solid rgba(192,132,252,.16);
+    -webkit-backdrop-filter: blur(var(--blur));
+    backdrop-filter: blur(var(--blur));
+    overflow: hidden;
+  }
+  .itinerary__route {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: var(--sp-5);
+  }
+  .planetPill        { display: flex; flex-direction: column; align-items: center; gap: var(--sp-1); }
+  .planetPill__ico   { font-size: 2.75rem; line-height: 1; animation: k-float 4s ease-in-out infinite; }
+  .planetPill__name  { font-family: var(--ff-display); font-size: var(--fz-sm); font-weight: 950; letter-spacing: .05em; }
+  .itinerary__arrow  { font-family: var(--ff-mono); font-size: 1.4rem; color: var(--a); }
+  
+  .facts    { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-3); }
+  .fact__k  { font-family: var(--ff-mono); font-size: var(--fz-2xs); color: var(--t-2); letter-spacing: .14em; text-transform: uppercase; }
+  .fact__v  { margin-top: 4px; font-family: var(--ff-mono); font-size: var(--fz-sm); font-weight: 900; }
+  .fact__v--accent { color: var(--a-2); }
