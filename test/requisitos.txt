@@ -1,0 +1,5 @@
+Cada card debe incluir: 
+1. Nombre de la mision(earth - mars) 
+2. fecha
+3. duracion 
+4 estado (completed)
